@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #222;
+}
+
+.app {
+  width: 400px;
+  margin: 60px auto;
+}
+
+.screen { display: none; }
+.screen.on { display: block; }
+
+#login, .panel, .bal {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+h2 { margin: 0 0 15px; }
+
+label { display: block; margin: 10px 0 5px; }
+#submitBtn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  background:red;
+  border: 0;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  background:teal;
+  border: 0;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.act {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.bal { text-align: center; }
+.amt { font-size: 32px; font-weight: bold; }
+
+.hint { font-size: 13px; color: #666; }
+
+.panel { display: none; }
+.panel.on { display: block; }
+
+.alert, .ok { display: none; padding: 8px; margin-bottom: 10px; }
+.alert { background: #fdd; color: #c00; }
+.ok { background: #dfd; color: #070; }
+.alert.on, .ok.on { display: block; }

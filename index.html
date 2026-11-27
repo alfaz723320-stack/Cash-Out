@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Class#23|</title>
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+<main class="app">
+
+  <section id="login" class="screen on">
+    <div id="loginErr" class="alert" role="alert"></div>
+    <label for="phone">Mobile number</label>
+    <input id="phone" inputmode="numeric" maxlength="11" placeholder="00000" autocomplete="off">
+    <label for="pin"> PIN</label>
+    <input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="4 Digit" autocomplete="off">
+   <button id="submitBtn">submit</button>
+  </section>
+
+  <section id="dash" class="screen">
+    <div class="bal">
+      <div class="amt" id="bal">25,000</div>
+    </div>
+    <div class="acts">
+      <button class="act" data-open="cash">Cash Out</button>
+    </div>
+
+    <div id="cash" class="panel">
+      <h2>Cash Out</h2>
+      <div class="alert" role="alert"></div>
+      <label for="cAgent">Agent number</label>
+      <input id="cAgent" inputmode="numeric" maxlength="11" placeholder="00000">
+      <label for="cAmt">Amount </label>
+      <input id="cAmt" inputmode="numeric" placeholder="500">
+      <button class="btn" data-go="cash">Continue</button>
+      <div class="ok"></div>
+    </div>
+
+    <div id="send" class="panel">
+      <h2>Send Money</h2>
+      <div class="alert" role="alert"></div>
+      <label for="sRec">Receiver number</label>
+      <input id="sRec" inputmode="numeric" maxlength="11" placeholder="01700">
+      <label for="sAmt">Amount </label>
+      <input id="sAmt" inputmode="numeric" placeholder="1000">
+      <button class="btn" data-go="send">Continue</button>
+      <div class="ok"></div>
+    </div>
+
+  </section>
+</main>
+<script src="./js/script.js"></script>
+</body>
+</html>
